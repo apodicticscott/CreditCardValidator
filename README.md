@@ -12,9 +12,8 @@ A simple terminal-based credit card validator built with Go and BubbleTea, featu
 
 ## Installation
 
-1. Clone the repository:
+1. Clone the repository and cd into it:
 ```bash
-git clone <repository-url>
 cd CreditCardValidator
 ```
 
